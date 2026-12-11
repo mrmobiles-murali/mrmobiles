@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#101827">
+  <meta name="description" content="Contact MR Mobiles for mobile phone repairs and support.">
+  <title>MR Mobiles | Mobile Repair &amp; Support</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #172033;
+      --muted: #647086;
+      --accent: #f0a629;
+      --paper: #f7f8fb;
+      --line: #e4e8ef;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      background: var(--paper);
+      color: var(--ink);
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      line-height: 1.6;
+    }
+    a { color: inherit; }
+    .wrap { width: min(1080px, calc(100% - 40px)); margin-inline: auto; }
+    header { background: #101827; color: #fff; }
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 24px;
+    }
+    .brand { font-size: 1.2rem; font-weight: 800; letter-spacing: .04em; text-decoration: none; }
+    .brand span { color: var(--accent); }
+    nav { display: flex; gap: 26px; }
+    nav a { color: #d7dce5; font-size: .95rem; text-decoration: none; }
+    nav a:hover, nav a:focus-visible { color: #fff; }
+    .hero {
+      padding: clamp(72px, 12vw, 136px) 0 100px;
+      background: radial-gradient(ellipse at 82% 30%, #26364f 0, #101827 54%);
+      color: white;
+    }
+    .eyebrow { color: var(--accent); font-size: .78rem; font-weight: 800; letter-spacing: .16em; text-transform: uppercase; }
+    h1 { max-width: 720px; margin: 14px 0 18px; font-size: clamp(2.6rem, 8vw, 5rem); line-height: 1.04; letter-spacing: -.055em; }
+    .hero p { max-width: 560px; margin: 0; color: #c3ccda; font-size: 1.1rem; }
+    .button {
+      display: inline-flex;
+      min-height: 48px;
+      align-items: center;
+      justify-content: center;
+      margin-top: 30px;
+      padding: 0 22px;
+      border-radius: 7px;
+      background: var(--accent);
+      color: #171d28;
+      font-weight: 750;
+      text-decoration: none;
+    }
+    .button:hover { background: #ffc252; }
+    section { padding: 78px 0; }
+    .section-heading { max-width: 620px; margin-bottom: 30px; }
+    h2 { margin: 0 0 10px; font-size: clamp(1.8rem, 4vw, 2.5rem); line-height: 1.2; letter-spacing: -.035em; }
+    .section-heading p, .card p, .contact-card p { color: var(--muted); }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
+    .card, .contact-card {
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      background: #fff;
+      padding: 25px;
+    }
+    .card h3 { margin: 0 0 8px; font-size: 1.08rem; }
+    .card p { margin: 0; font-size: .95rem; }
+    .contact { background: #fff; }
+    .contact-grid { display: grid; grid-template-columns: 1.1fr .9fr; gap: 34px; align-items: start; }
+    .contact-card { background: var(--paper); }
+    .contact-card h3 { margin-top: 0; }
+    .contact-card p { margin: 8px 0; }
+    .contact-card strong { color: var(--ink); }
+    footer { padding: 22px 0; background: #101827; color: #c3ccda; font-size: .9rem; }
+    footer .wrap { display: flex; justify-content: space-between; gap: 16px; }
+    @media (max-width: 700px) {
+      .nav { min-height: 68px; }
+      nav { gap: 14px; }
+      nav a { font-size: .85rem; }
+      .cards, .contact-grid { grid-template-columns: 1fr; }
+      section { padding: 60px 0; }
+    }
+    @media (max-width: 420px) {
+      .wrap { width: min(100% - 28px, 1080px); }
+      nav { gap: 10px; }
+      nav a { font-size: .8rem; }
+      footer .wrap { flex-direction: column; }
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="wrap nav">
+      <a class="brand" href="#home" aria-label="MR Mobiles home">MR <span>MOBILES</span></a>
+      <nav aria-label="Main navigation">
+        <a href="#services">Services</a>
+        <a href="#about">About</a>
+        <a href="#contact">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="wrap">
+        <div class="eyebrow">MR Mobiles</div>
+        <h1>Mobile help, made simple.</h1>
+        <p>Need help with your phone? Get in touch with MR Mobiles to ask about repairs, service, and support.</p>
+        <a class="button" href="#contact">Get in touch</a>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="wrap">
+        <div class="section-heading">
+          <div class="eyebrow">How we can help</div>
+          <h2>Phone service that starts with a conversation.</h2>
+          <p>Tell us what’s going on and we’ll help you understand the next step. Contact us to confirm available services and pricing.</p>
+        </div>
+        <div class="cards">
+          <article class="card">
+            <h3>Phone repairs</h3>
+            <p>Ask us about repair options for your device and the issue you’re experiencing.</p>
+          </article>
+          <article class="card">
+            <h3>Device support</h3>
+            <p>Get help with common phone questions, setup, and troubleshooting.</p>
+          </article>
+          <article class="card">
+            <h3>Accessories</h3>
+            <p>Contact us to check availability of accessories for your device.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="contact">
+      <div class="wrap contact-grid">
+        <div>
+          <div class="eyebrow">About MR Mobiles</div>
+          <h2>Here to help keep you connected.</h2>
+          <p class="section-heading">Have a question about your phone? Reach out to discuss your needs. We’ll confirm the available options and any costs before work begins.</p>
+        </div>
+        <aside class="contact-card" id="contact">
+          <h3>Visit or contact us</h3>
+          <p><strong>Phone:</strong> <a href="tel:+910000000000">[Add your phone number]</a></p>
+          <p><strong>Address:</strong> [Add your shop address]</p>
+          <p><strong>Opening hours:</strong> [Add your business hours]</p>
+          <p><strong>Email:</strong> <a href="mailto:hello@example.com">[Add your email address]</a></p>
+        </aside>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="wrap">
+      <span>© <span id="year">2026</span> MR Mobiles</span>
+      <span>Phone repairs &amp; support</span>
+    </div>
+  </footer>
+</body>
+</html>
